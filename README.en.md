@@ -11,7 +11,7 @@ Example: “Use supplier-alternative-research to analyze the attached specificat
 Read [English skill instructions](SKILL.en.md), [English reference index](references/en/index.md) and [acceptance exercise](examples/acceptance-case.en.md). The original workflow defaults to a Chinese Word report with editable comparison tables and a UTF-8 parameter evidence CSV; English documentation does not silently change the output language or schema.
 
 Corporate-information platforms can supply attributed leads, not automatic verification or shared subscriptions. No supplier contact, quotation request, order or engineering approval is performed. Test the fictional classification exercise and a nonconfidential real specification separately on a new host; do not treat one as the other.
-## 许可 / License
+许可 / License
 
 Copyright (c) 2026 Zhou Jie。非商业用途免费使用，其他使用须事先取得 Zhou Jie 的书面授权；企业内部商业业务使用也须授权。联系：[3504264104@qq.com](mailto:3504264104@qq.com)。
 
